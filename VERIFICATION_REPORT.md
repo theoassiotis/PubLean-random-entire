@@ -4,7 +4,7 @@
 
 Executable Lean tokens were compared to the historically checked mathematical source, including all companion modules and 31 paired comparator statements. Namespaces, definitions, statements and proofs are preserved. Selected comments and file locations changed. Lake source-directory entries preserve module paths. Lightweight checks cover local import completeness, dependency pins, source inventory, hashes, documentation links and public content.
 
-This packaged snapshot has not received a fresh clean build, Comparator run or standalone kernel replay. Historical evidence below covers the same executable mathematical source. Source-directory settings and portable scripts have received static checks.
+The preparation checks did not include compilation. The clean checkout build on 10 December described below verifies the packaged source-directory settings and compilation interfaces. No new Comparator or standalone kernel replay was performed.
 
 The lightweight checker passed for 836 preserved Lean files and 31 target
 contracts. Vendor inventories, complete local import resolution, nine public
@@ -12,6 +12,42 @@ dependency pins, all four configuration inventories, documentation links,
 file hashes and historical evidence bindings passed. Shell syntax and citation
 metadata checks passed. The candidate contains no Git history, automation
 directory, cache, symlink or bytecode file.
+
+## Clean Cloud build · 10 December 2026
+
+The tested release source commit is cea140c90d466f3ff94fd9188a3c36bdab0cd383. A fresh isolated checkout
+of that commit started with no project build directory. All companion source
+came from its bundled vendor directories. Previously built artifacts were
+used only for the nine public dependencies at their locked revisions.
+The checkout contained the exact 885-file reviewed payload.
+
+On Linux 6.18.64 x86-64 with Lean v4.36.0-rc2,
+compiler b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a, the ordinary
+lake build passed all **9,904 jobs** with exit 0 in **874 seconds**.
+All **828 production modules** have freshly compiled artifacts.
+The build included **500 guarded axiom checks** and reported existing
+deprecation and linter warnings.
+
+The following compilation checks also exited 0:
+
+    lake build +ComparatorChecks.Core.Solution +ComparatorChecks.Analysis.Solution +ComparatorChecks.Probability.Solution +ComparatorChecks.Ensembles.Solution
+    lake env lean verification/Check.lean
+    python3 -B verification/check.py --axiom-log statement-axioms.log
+
+All **31 transitive axiom reports** use exactly propext, Classical.choice
+and Quot.sound. The source inventories, dependency closure, signatures,
+file hashes and historical evidence bindings passed the packaged Python check.
+
+No mathematical source, build setting, dependency revision, comparator
+configuration or executable script needed repair. The subsequent changes
+add this report, build evidence and refreshed file hashes.
+The Comparator and additional kernel results below remain historical.
+Compilation and axiom checking do not independently establish agreement with
+the paper. The conditional and omitted mathematical scope is unchanged.
+
+[Build record](verification/evidence/clean-cloud-build.json) ·
+[Build summary](verification/evidence/clean-cloud-build.txt) ·
+[Axiom reports](verification/evidence/clean-cloud-axioms.txt)
 
 ## Preserved verification · 5 December 2026
 

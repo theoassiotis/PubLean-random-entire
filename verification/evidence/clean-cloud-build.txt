@@ -1,0 +1,8 @@
+Tested source cea140c90d466f3ff94fd9188a3c36bdab0cd383
+2026-12-10T12:41:41Z — 2026-12-10T12:56:15Z
+lake build: exit 0; 9904 jobs; all 828 production modules compiled.
+500 guarded axiom checks passed.
+Four packaged Solution modules compiled; exit 0.
+verification/Check.lean compiled; exit 0.
+31 transitive axiom queries passed the declared policy.
+No new Comparator or independent kernel run.
