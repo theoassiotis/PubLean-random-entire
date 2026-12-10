@@ -1,0 +1,12 @@
+{
+  "library": "InterlacingDiffusions",
+  "license": "Apache-2.0",
+  "source_sha256": {
+    "InterlacingDiffusions/Analysis/Andreief.lean": "d0484f1d4e2a555f89931a2edf0552bb5f765edf7ea2370cd60c5b336da2f4c9",
+    "InterlacingDiffusions/Analysis/BoxDeterminantIntegral.lean": "6fbdd75aa682f4d36f389030c8fe879d2bc7b7ac33242a6bcdf0c742e339f2a8",
+    "InterlacingDiffusions/Analysis/IidVandermonde.lean": "2645c89435498e0ab2e3f21ff86ed1a718f87e37e1f2365b7763acd6ad4f7a81",
+    "InterlacingDiffusions/Analysis/OrderedChamberIntegral.lean": "c1cd7985589f48719c551c106a33a403f920524d022d601dd9e36894b2304cc1",
+    "InterlacingDiffusions/Basic.lean": "b54968fd33f84e2ea158443258fd9cc8ab4a15a9f696480ff122fa66d054dce1",
+    "InterlacingDiffusions/Geometry.lean": "78ec9d616f3a9743ad2a2212fc6aaa2dc433c7d2593c07ef4d55c61c5be69e4a"
+  }
+}

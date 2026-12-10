@@ -1,0 +1,7 @@
+{
+  "library": "LaguerrePilot",
+  "license": "Apache-2.0",
+  "source_sha256": {
+    "LaguerrePilot/Imports.lean": "7d19f223380bace6ec39d3ba577f42b2173d3f7e660ad1b3565c3e46aeacfae8"
+  }
+}

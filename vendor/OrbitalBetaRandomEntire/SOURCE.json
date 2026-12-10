@@ -1,0 +1,13 @@
+{
+  "library": "OrbitalBetaRandomEntire",
+  "license": "Apache-2.0",
+  "source_sha256": {
+    "OrbitalBetaRandomEntire/BoundaryTheorems.lean": "aa1c146eedb97b286bda85562377b0e6e37ad5bd5adad9c02b763a2866e9f46f",
+    "OrbitalBetaRandomEntire/CoherenceAdapter.lean": "8132b7d524e114703792c72cef6d705416e636ced824d460e34cebe2a8a78540",
+    "OrbitalBetaRandomEntire/NativeDiagonalLaw.lean": "976f9860b0e2acbb4510d775bfaa8cb35ed05c6b5cf766687f7c9c6c36248612",
+    "OrbitalBetaRandomEntire/NativeRowExtension.lean": "1a1b93f70c5b124106d243008c7187b77b020b7a76391a153b622f35f7b78b0c",
+    "OrbitalBetaRandomEntire/PureDiagonalExport.lean": "c3f0b9af66cf326ee8b6a4bafccc0bba6b7f5e1b4484996013e4ef3956e7c533",
+    "OrbitalBetaRandomEntire/StateAdapter.lean": "e2ebff070bcc3eb60c2bb61c0f20bd62ae36e4029bd2d41b999310df22920493",
+    "OrbitalBetaRandomEntire/Theorem43Export.lean": "268fdb48c608fd10697c7324d2ff484396b5ccb7a85049152e03d48169488931"
+  }
+}

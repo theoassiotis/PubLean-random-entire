@@ -1,0 +1,79 @@
+{
+  "Core.log": {
+    "original_sha256": "37e817728fda6fc5390516831bb74f684e75724a12dbab45dc4204625fa7823e",
+    "excerpt": "verdict and diagnostic lines only",
+    "date": "2026-12-05",
+    "excerpt_path": "Core.txt",
+    "excerpt_sha256": "2c8a1285153d2ac838ff12abeacdc41d7b18f822402289094c4e69a428118001"
+  },
+  "Analysis.log": {
+    "original_sha256": "271e0ddd062efcf88a98875c5d3fb154cf90dc6199d32215726432457d1f5702",
+    "excerpt": "verdict and diagnostic lines only",
+    "date": "2026-12-05",
+    "excerpt_path": "Analysis.txt",
+    "excerpt_sha256": "2c8a1285153d2ac838ff12abeacdc41d7b18f822402289094c4e69a428118001"
+  },
+  "Probability.log": {
+    "original_sha256": "29fa7f18ff6aa8671552f2cef1eae061d6c01565c272bc930b326ecffb906d00",
+    "excerpt": "verdict and diagnostic lines only",
+    "date": "2026-12-05",
+    "excerpt_path": "Probability.txt",
+    "excerpt_sha256": "2c8a1285153d2ac838ff12abeacdc41d7b18f822402289094c4e69a428118001"
+  },
+  "Ensembles.log": {
+    "original_sha256": "508d64b365d07cc084dfed0e189d25034f639b5753b9beb443f8a40ebce74e09",
+    "excerpt": "verdict and diagnostic lines only",
+    "date": "2026-12-05",
+    "excerpt_path": "Ensembles.txt",
+    "excerpt_sha256": "2c8a1285153d2ac838ff12abeacdc41d7b18f822402289094c4e69a428118001"
+  },
+  "Core-paranoid.log": {
+    "original_sha256": "3b2e1d87069bddc7400620e002f36af4bf7e86a441c5fcddbe3309b2f411926a",
+    "excerpt": "verdict and diagnostic lines only",
+    "date": "2026-12-05",
+    "excerpt_path": "Core-paranoid.txt",
+    "excerpt_sha256": "527e15c59621cdf34a2b0ef1fe56ae39131b79d84c4c37d9720823c0527a4f41"
+  },
+  "clean-build.log": {
+    "original_sha256": "661d2223b0a55f47f5896fe12099ed4b6513c4044ff97334436feaecf000ca8a",
+    "excerpt": "verdict and diagnostic lines only",
+    "date": "2026-12-05",
+    "excerpt_path": "clean-build.txt",
+    "excerpt_sha256": "93f81b4cb3c7fbd08fe88dedbdc3d7130a80efbd58019306b57d44dbfc4fa563"
+  },
+  "project-build.log": {
+    "original_sha256": "77131ab5b6cc5b8fcf922e8c2eff8e9f8c8107da48a234c0e1ff29edd60b0fe1",
+    "excerpt": "verdict and diagnostic lines only",
+    "date": "2026-12-05",
+    "excerpt_path": "project-build.txt",
+    "excerpt_sha256": "93f81b4cb3c7fbd08fe88dedbdc3d7130a80efbd58019306b57d44dbfc4fa563"
+  },
+  "Analysis-first.log": {
+    "original_sha256": "fd78d1e90fd659ff3191de5e5bc6ed4a94f1af4a6f34503097fd89dce375a420",
+    "excerpt": "verdict and diagnostic lines only",
+    "date": "2026-12-05",
+    "excerpt_path": "Analysis-first.txt",
+    "excerpt_sha256": "77e68c06f8416e4eedc89c838ac0ba9be0b35ef621df804b01e3a6165df9f43b"
+  },
+  "host-sandbox.log": {
+    "original_sha256": "a5df77bc6f4f12700f3b54f7b29a6f314b0ce1038df7532b44005f4e34291353",
+    "excerpt": "verdict and diagnostic lines only",
+    "date": "2026-12-05",
+    "excerpt_path": "host-sandbox.txt",
+    "excerpt_sha256": "97bf323c9afbd4ab47c0024e87d64198a91f56519fe25a6af2149e9920043a37"
+  },
+  "kernel-replay.txt": {
+    "original_sha256": "c1a2d8639df79241fa4698073b79a096c7634ebd9fbe44a4852d56c114df85d7",
+    "date": "2026-12-03",
+    "excerpt": "kernel verdict or axiom output lines",
+    "excerpt_path": "kernel-replay.txt",
+    "excerpt_sha256": "c1a2d8639df79241fa4698073b79a096c7634ebd9fbe44a4852d56c114df85d7"
+  },
+  "axioms.txt": {
+    "original_sha256": "42550469d82c2c4a7ed2c58bafae830fabb0920e3d82862c254634c23c323679",
+    "date": "2026-12-03",
+    "excerpt": "kernel verdict or axiom output lines",
+    "excerpt_path": "axioms.txt",
+    "excerpt_sha256": "6df675ebac3457abc910dc63226c137d50347dedb6eb7d4307f9471b8744e593"
+  }
+}

@@ -1,0 +1,53 @@
+name = "ov"
+version = "0.1.0"
+defaultTargets = ["OV"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "7bcc5e95ffc0d80d94adc6f17715f224d59d209b"
+
+[[lean_lib]]
+name = "OV"
+
+[[lean_lib]]
+name = "OrbitalBeta"
+srcDir = "vendor/OrbitalBeta"
+
+[[lean_lib]]
+name = "OrbitalBetaRandomEntire"
+srcDir = "vendor/OrbitalBetaRandomEntire"
+
+[[lean_lib]]
+name = "LaguerreGeneral"
+srcDir = "vendor/LaguerreGeneral"
+
+[[lean_lib]]
+name = "LaguerrePilot"
+srcDir = "vendor/LaguerrePilot"
+
+[[lean_lib]]
+name = "MatrixBougerol"
+srcDir = "vendor/MatrixBougerol"
+
+[[lean_lib]]
+name = "InverseWishart"
+srcDir = "vendor/InverseWishart"
+
+[[lean_lib]]
+name = "ISDE"
+srcDir = "vendor/ISDE"
+
+[[lean_lib]]
+name = "CauchyMoments"
+srcDir = "vendor/CauchyMoments"
+
+[[lean_lib]]
+name = "InterlacingDiffusions"
+srcDir = "vendor/InterlacingDiffusions"
+
+# Explicitly selected by lake comparator. The default target remains OV.
+[[lean_lib]]
+name = "ComparatorChecks"
+srcDir = "comparators"
+globs = ["ComparatorChecks.+"]

@@ -1,0 +1,24 @@
+{
+  "challenge_module": "ComparatorChecks.Ensembles.Challenge",
+  "solution_module": "ComparatorChecks.Ensembles.Solution",
+  "theorem_names": [
+    "PaperComparator.Ensembles.point_one_complete",
+    "PaperComparator.Ensembles.huaPickrell_consistent",
+    "PaperComparator.Ensembles.inverseLaguerre_consistent",
+    "PaperComparator.Ensembles.huaPickrell_matrix_convergence",
+    "PaperComparator.Ensembles.huaPickrell_convergence",
+    "PaperComparator.Ensembles.inverseLaguerre_convergence",
+    "PaperComparator.Ensembles.inverseLaguerre_bessel_identification",
+    "PaperComparator.Ensembles.inverseLaguerre_bessel_convergence",
+    "PaperComparator.Ensembles.huaPickrell_determinantal_identification",
+    "PaperComparator.Ensembles.huaPickrell_boundary_gaussian_zero",
+    "PaperComparator.Ensembles.huaPickrell_boundary_principalValue",
+    "PaperComparator.Ensembles.huaPickrell_pv_convergence",
+    "PaperComparator.Ensembles.huaPickrell_zero_sine_kernel"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

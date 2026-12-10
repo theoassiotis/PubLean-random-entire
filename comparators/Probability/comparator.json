@@ -1,0 +1,16 @@
+{
+  "challenge_module": "ComparatorChecks.Probability.Challenge",
+  "solution_module": "ComparatorChecks.Probability.Solution",
+  "theorem_names": [
+    "PaperComparator.Probability.theorem_3_1",
+    "PaperComparator.Probability.corollary_3_3",
+    "PaperComparator.Probability.theorem_4_3",
+    "PaperComparator.Probability.proposition_4_8_matrix",
+    "PaperComparator.Probability.proposition_4_8_array"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

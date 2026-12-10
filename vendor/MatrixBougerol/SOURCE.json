@@ -1,0 +1,13 @@
+{
+  "library": "MatrixBougerol",
+  "license": "Apache-2.0",
+  "source_sha256": {
+    "MatrixBougerol/ChamberDensity.lean": "35ff1e5fce99f53e19136401e95c79cbc14072d1fa2b526df79871fafc6b9ad1",
+    "MatrixBougerol/ChamberReversal.lean": "2f00786c8f050a68600b40358801be320bc40dc152a93274015384054fd1f959",
+    "MatrixBougerol/HuaPickrellIntegrability.lean": "d2835fd607ca7e8ebebe9a3b1bf6a1ba7fd0a3171e35c05d32d21b3907b8f9cf",
+    "MatrixBougerol/HuaPickrellMatrixMeasure.lean": "bf6d160ae0303786d6e721b4354491108ccd703d80186f4acaca33e2b22340c4",
+    "MatrixBougerol/HuaPickrellMatrixWeight.lean": "a413842fffbbdce218f41b72e1d8e2c1657924f6a11e684dc7d4b2b61e29e055",
+    "MatrixBougerol/HuaPickrellOrderedMeasure.lean": "b87f1cd08acaddb2094b193142e56ff76a5fcbd6d95c804dcbb84cf40cebd48d",
+    "MatrixBougerol/ScalarWeight.lean": "97971a68c1f87d6649a8fe94d345fce5d5848c47682cd2db660a8d04ebbebd39"
+  }
+}

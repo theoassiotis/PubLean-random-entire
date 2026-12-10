@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChecks.Core.Challenge",
+  "solution_module": "ComparatorChecks.Core.Solution",
+  "theorem_names": [
+    "PaperComparator.Core.proposition_2_5_on_compacts",
+    "PaperComparator.Core.canonicalProduct_hasProdLocallyUniformlyOn",
+    "PaperComparator.Core.E_entire"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

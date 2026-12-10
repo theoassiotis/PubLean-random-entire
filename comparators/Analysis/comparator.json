@@ -1,0 +1,21 @@
+{
+  "challenge_module": "ComparatorChecks.Analysis.Challenge",
+  "solution_module": "ComparatorChecks.Analysis.Solution",
+  "theorem_names": [
+    "PaperComparator.Analysis.continuous_EContinuous",
+    "PaperComparator.Analysis.remark_2_7",
+    "PaperComparator.Analysis.proposition_4_6",
+    "PaperComparator.Analysis.proposition_4_7_analytic",
+    "PaperComparator.Analysis.proposition_5_1",
+    "PaperComparator.Analysis.lemma_5_3",
+    "PaperComparator.Analysis.proposition_5_6",
+    "PaperComparator.Analysis.proposition_5_7",
+    "PaperComparator.Analysis.remark_5_5",
+    "PaperComparator.Analysis.remark_5_5_order_two"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

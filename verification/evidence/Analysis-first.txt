@@ -1,0 +1,5 @@
+error: ComparatorChecks/Analysis/Solution.lean:54:2: Unknown identifier `OV.proposition_5_1`
+error: ComparatorChecks/Analysis/Solution.lean:62:32: Unknown identifier `ProbabilityMeasure`
+error: ComparatorChecks/Analysis/Solution.lean:63:2: Unknown identifier `OV.proposition_5_6`
+error: build failed
+error: Child exited with 1

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "mathematical_source_sha256": "11a221b0009df56ca8104137615de6aeb76378eadda9c6210309241b47d5c017",
+  "relation": "Executable-token equality with historical proof sources and declarations. Four JSON configurations retain exact bytes. Locations and selected comments differ. No packaged-layout kernel check is claimed.",
+  "toolchain_sha256": "11c697aebe5b539d74f5069e497a588e7dfab1c4eeb74313f28357e351c55ca3",
+  "manifest_sha256": "dfffd09d23c7ff247f5ef54f3a15096a21d21f4a887880ecb718956d7aeaa5a8",
+  "suites": {
+    "Core": {
+      "targets": 3,
+      "exit": 0,
+      "config_sha256": "bd46bd75e49bb3f206355626293c169e5c5a1b630be7305e950cee0caebbda08",
+      "challenge_token_sha256": "c909b1d863940b31d54ab457a71846817b9d762602aa8e38a37186dea0141971",
+      "solution_token_sha256": "f81d3c9b8f11a8c6af458aaa9edc8ad6516d777b7d8291bbd2432cf600aa9aed",
+      "date": "2026-12-05"
+    },
+    "Analysis": {
+      "targets": 10,
+      "exit": 0,
+      "config_sha256": "4dc7c2a7c130df706ef4fd8aef98a77c03d78d6809a29f896203fcb9aa4f58fe",
+      "challenge_token_sha256": "6f8288f6e0d490ec61028bb8cc5693f15f1a61be82e11e785a65a5cd0fa6525f",
+      "solution_token_sha256": "f274b66016d496e57e81ce7c9d37879b0803b4ffd27964710257cdc8082e292b",
+      "date": "2026-12-05"
+    },
+    "Probability": {
+      "targets": 5,
+      "exit": 0,
+      "config_sha256": "493ca5ab0debaeb5eb43f312d9ed9922dd9e7fb0e24b2675533159fbb248f89b",
+      "challenge_token_sha256": "681ab5f3705dfa8b48ac4731577f27564efa84df6d80e7eff1421c9c32833ea3",
+      "solution_token_sha256": "7d4ed1e25319c86b3d58e98df2d7d040e82ba17196c7083f4134ed9febea3311",
+      "date": "2026-12-05"
+    },
+    "Ensembles": {
+      "targets": 13,
+      "exit": 0,
+      "config_sha256": "47893421357a9ec90fbbbbeb11568c74f1f08501f6d5ba543589b4c870d24f7f",
+      "challenge_token_sha256": "0bc5ee7fd164eaac26ed672a6acecfcd3f2a729fdba8a28544c6f6b167b83836",
+      "solution_token_sha256": "c45e244357ac9f1d68715e9f3cca6970080a8390683fbdc86d94f99f813314c9",
+      "date": "2026-12-05"
+    }
+  },
+  "historical_kernel_replay": {
+    "date": "2026-12-03",
+    "exit": 0,
+    "project_declarations": 12982,
+    "trusted_imports": 364
+  },
+  "historical_axiom_checks": {
+    "date": "2026-12-03",
+    "outputs": 93,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "historical_launchers": [
+    {
+      "scope": "initial multi-suite launcher",
+      "exit": 1,
+      "cause": "Analysis proof imports absent"
+    },
+    {
+      "scope": "repaired Analysis launcher",
+      "exit": 0
+    },
+    {
+      "scope": "initial host and container sandbox setup",
+      "exit": 1,
+      "cause": "namespace setup restriction before judgment"
+    }
+  ]
+}

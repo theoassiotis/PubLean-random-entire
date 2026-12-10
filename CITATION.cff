@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the mathematical source and this formalisation."
+title: "Random entire functions in Lean"
+type: software
+license: Apache-2.0
+authors:
+  - family-names: Assiotis
+    given-names: Theodoros
+preferred-citation:
+  type: article
+  title: "Random entire functions from random polynomials with real zeros"
+  authors:
+    - family-names: Assiotis
+      given-names: Theodoros
+  url: "https://arxiv.org/abs/2202.03362v3"

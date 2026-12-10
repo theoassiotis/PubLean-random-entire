@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "declaration": "PaperComparator.Core.proposition_2_5_on_compacts",
+      "signature": "theorem proposition_2_5_on_compacts (x : (N : ℕ) → Tuple N) (ω : Parameters) :\n    ((∀ i, Tendsto (fun N => (x N).pos i) atTop (𝓝 (ω.pos i))) ∧\n      (∀ i, Tendsto (fun N => (x N).neg i) atTop (𝓝 (ω.neg i))) ∧\n      Tendsto (fun N => (x N).sum) atTop (𝓝 ω.gamma1) ∧\n      Tendsto (fun N => (x N).sumSq) atTop (𝓝 ω.delta)) ↔\n    ∀ K : Set ℂ, IsCompact K →\n      TendstoUniformlyOn (fun N => (x N).polynomial) (E ω) atTop K",
+      "signature_token_sha256": "b1300e92a57c9e8bb6f277b486d323d8c76e00d942d90660511696b046f6e546",
+      "challenge": "comparators/ComparatorChecks/Core/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Core.canonicalProduct_hasProdLocallyUniformlyOn",
+      "signature": "theorem canonicalProduct_hasProdLocallyUniformlyOn {a : ℕ → ℝ}\n    (ha : Summable (fun i => (a i) ^ 2)) :\n    HasProdLocallyUniformlyOn (fun i z => factor (z * (a i : ℂ)))\n      (canonicalProduct a) Set.univ",
+      "signature_token_sha256": "0f21fc5fb9ff4bbf71571aaf73b1d40c55f70e1794027fb521b974e1c52e608c",
+      "challenge": "comparators/ComparatorChecks/Core/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Core.E_entire",
+      "signature": "theorem E_entire (ω : Parameters) : Differentiable ℂ (E ω)",
+      "signature_token_sha256": "97667a457be26c991b2dddfaee3e9a36a1f204d8f617c2ef0a114e19e754c6e2",
+      "challenge": "comparators/ComparatorChecks/Core/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Analysis.continuous_EContinuous",
+      "signature": "theorem continuous_EContinuous : Continuous EContinuous",
+      "signature_token_sha256": "af2d3d74d9c4cc61a73a7577443ecb70e40b81b76136e6e98e12157528da63d7",
+      "challenge": "comparators/ComparatorChecks/Analysis/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Analysis.remark_2_7",
+      "signature": "theorem remark_2_7 {x : (N : ℕ) → Tuple N} {ω : Parameters} (h : Conditions x ω)\n    (hx : ∀ n i, 0 ≤ (x n).x i) :\n    ω.neg = 0 ∧ Summable ω.pos ∧ (∑' i, ω.pos i) ≤ ω.gamma1 ∧ ω.gamma2 = 0 ∧\n      ∀ z : ℂ, E ω z = Complex.exp (((-ω.gamma1 + ∑' i, ω.pos i : ℝ) : ℂ) * z) *\n        (∏' i, (1 - z * (ω.pos i : ℂ)))",
+      "signature_token_sha256": "a8ee440864d0eedd0b4d7e162110d981c5eff8ca5b81cf6b2bcbfbe37cef369d",
+      "challenge": "comparators/ComparatorChecks/Analysis/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Analysis.proposition_4_6",
+      "signature": "theorem proposition_4_6 {x : (N : ℕ) → Tuple N} {c : ℕ → ℝ} {g : ℂ → ℂ}\n    (hg : Differentiable ℂ g) {r : ℝ} (hr : 0 < r)\n    (hreal : TendstoUniformlyOn (fun n (t : ℝ) => renormalizedPolynomial (x n) (c n) t)\n      (fun t : ℝ => g t) atTop (Ioo (-r) r))\n    (hfirst : TendstoUniformlyOn (fun n (t : ℝ) => deriv (renormalizedPolynomial (x n) (c n)) t)\n      (fun t : ℝ => deriv g t) atTop (Ioo (-r) r))\n    (hsecond : TendstoUniformlyOn (fun n (t : ℝ) =>\n        deriv (deriv (renormalizedPolynomial (x n) (c n))) t)\n      (fun t : ℝ => deriv (deriv g) t) atTop (Ioo (-r) r)) :\n    ∃ ν : Parameters, E ν = g ∧\n      TendstoLocallyUniformlyOn (fun n => renormalizedPolynomial (x n) (c n)) g atTop univ",
+      "signature_token_sha256": "b4f333fb6caa6a6a802147f422a5962351c45ebe08eb989eae27909689637d12",
+      "challenge": "comparators/ComparatorChecks/Analysis/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Analysis.proposition_4_7_analytic",
+      "signature": "theorem proposition_4_7_analytic {S : Type*} [MeasurableSpace S] (μ : Measure S)\n    (lam : S → (N : ℕ) → Fin N → ℝ) (F : S → ℂ → ℂ)\n    (h45 : ∀ᵐ s ∂μ, Differentiable ℂ (F s) ∧\n      RealC2Converges (fun N => softEdgePolynomial (lam s N)) (F s)) :\n    ∀ᵐ s ∂μ, ∃ ω : Parameters, E ω = F s ∧\n      ∀ K : Set ℂ, IsCompact K → TendstoUniformlyOn\n        (fun N => softEdgePolynomial (lam s N)) (F s) atTop K",
+      "signature_token_sha256": "4ed5a97f519419a8e0fa6dd1eeb1c29d0f842a7bcf4af4ada04e290eda05959d",
+      "challenge": "comparators/ComparatorChecks/Analysis/Challenge.lean",
+      "proof_status": "conditional",
+      "external_mathematical_hypotheses": [
+        "a.s. entireness and real compact C2 convergence"
+      ]
+    },
+    {
+      "declaration": "PaperComparator.Analysis.proposition_5_1",
+      "signature": "theorem proposition_5_1 : ∃ L : ℝ, 0 < L ∧ ∀ (ω ν : Parameters) (z : ℂ),\n    ‖E ω z - E ν z‖ ≤\n      Real.exp (|ω.gamma1| * ‖z‖ + 5 * ω.delta * ‖z‖ ^ 2) *\n        (Real.exp (|ω.gamma1 - ν.gamma1| * ‖z‖ + |ω.delta - ν.delta| / 2 * ‖z‖ ^ 2) - 1) +\n      ‖z‖ * (∑' i, (|ω.pos i - ν.pos i| ^ 3 + |ω.neg i - ν.neg i| ^ 3)) ^ (1 / 3 : ℝ) *\n        Real.exp (|ν.gamma1| * ‖z‖ + ν.delta / 2 * ‖z‖ ^ 2 +\n          L * (‖z‖ * (Real.sqrt ω.delta + Real.sqrt ν.delta) + 1) ^ 3)",
+      "signature_token_sha256": "88b629d17fa7aba259a337f3dfe1d12e4ff29324324360155641dbcefcf0c762",
+      "challenge": "comparators/ComparatorChecks/Analysis/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Analysis.lemma_5_3",
+      "signature": "theorem lemma_5_3 {ω : ℕ → Parameters} {ν : Parameters} (h : Tendsto ω atTop (𝓝 ν)) :\n    Tendsto (fun n => ∑' i, |(ω n).pos i - ν.pos i| ^ 3) atTop (𝓝 0) ∧\n      Tendsto (fun n => ∑' i, |(ω n).neg i - ν.neg i| ^ 3) atTop (𝓝 0)",
+      "signature_token_sha256": "1db6fe920757c228c277a6d8fe3ee0d6ba3bdfaeebf8ce54ea8cf5c72fbc4761",
+      "challenge": "comparators/ComparatorChecks/Analysis/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Analysis.proposition_5_6",
+      "signature": "theorem proposition_5_6 :\n    Function.Bijective (fun ν : ProbabilityMeasure Parameters => ν.map (fun p => (⟨EContinuous p, ⟨p, rfl⟩⟩ : LaguerrePolya)))",
+      "signature_token_sha256": "59e5f48f85ce07db76f7b3c72216da66044562623044f6665cd3beae95f997f6",
+      "challenge": "comparators/ComparatorChecks/Analysis/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Analysis.proposition_5_7",
+      "signature": "theorem proposition_5_7 (ω : Parameters) :\n    (∀ z : ℂ, Tendsto (fun R : ℝ => pvProduct ω R z) atTop (𝓝 (E ω z))) ↔\n      Tendsto (pvSum ω) atTop (𝓝 ω.gamma1) ∧ ω.gamma2 = 0",
+      "signature_token_sha256": "d2c068eb094b11c56ffae0e621eecddd63e81feff07f160322b6975bab3feb2f",
+      "challenge": "comparators/ComparatorChecks/Analysis/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Analysis.remark_5_5",
+      "signature": "theorem remark_5_5 (r : ℕ) (hr : 2≤r) :\n    (∀ ω : Parameters r hr,\n      HasProdLocallyUniformlyOn (fun i z => factor r (z*(ω.pos i : ℂ)))\n        (product r ω.pos) univ ∧\n      HasProdLocallyUniformlyOn (fun i z => factor r (z*((-ω.neg i : ℝ) : ℂ)))\n        (product r (fun i => -ω.neg i)) univ) ∧\n    (∀ ω : Parameters r hr, Differentiable ℂ (E ω)) ∧\n    Continuous (@EContinuous r hr) ∧\n    (∀ (ω ν : Parameters r hr) (z : ℂ), ‖E ω z-E ν z‖≤differenceBound ω ν z) ∧\n    (∀ (ω : ℕ → Parameters r hr) (ν : Parameters r hr), Tendsto ω atTop (𝓝 ν) →\n      Tendsto (fun n => distance (ω n) ν) atTop (𝓝 0) ∧\n      TendstoLocallyUniformlyOn (fun n => E (ω n)) (E ν) atTop univ)",
+      "signature_token_sha256": "b255ed5104aee69f03edee8a4e3c7b92b4d5cc287221adff3ba6227161748f13",
+      "challenge": "comparators/ComparatorChecks/Analysis/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Analysis.remark_5_5_order_two",
+      "signature": "theorem remark_5_5_order_two :\n    (∀ ω : OV.Parameters, parametersTwoHomeomorph ω = fromOriginal ω) ∧\n    (∀ (ω : OV.Parameters) (z : ℂ), E (parametersTwoHomeomorph ω) z = OV.E ω z)",
+      "signature_token_sha256": "1b959a781d305009d883bedd1f819ed5a5437d096223aa3249bd4b046cd629cd",
+      "challenge": "comparators/ComparatorChecks/Analysis/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Probability.theorem_3_1",
+      "signature": "theorem theorem_3_1 :\n    (∀ (M : ProbabilityMeasure InfiniteHermitian)\n      (hM : UnitaryInfinityInvariant (M : Measure InfiniteHermitian)),\n      ∃ ω : InfiniteHermitian → Parameters, Measurable ω ∧ M.map ω = MatrixModel.matrixBoundaryLaw (OV.Main.boundaryTheorems 1 zero_lt_one) M\n          ((infiniteInvariant_iff_unitaryInfinityInvariant _).mpr hM) ∧\n        ∀ᵐ A ∂(M : Measure InfiniteHermitian), ∀ K : Set ℂ, IsCompact K →\n          TendstoUniformlyOn (fun (N : ℕ) (z : ℂ) => det (1 - (z / (N : ℂ)) • (corner N A).val))\n            (E (ω A)) atTop K) ∧\n    (∀ ρ : ProbabilityMeasure LaguerrePolya, ∃ M : ProbabilityMeasure InfiniteHermitian,\n      UnitaryInfinityInvariant (M : Measure InfiniteHermitian) ∧ MatrixRealisesLP M ρ)",
+      "signature_token_sha256": "a68ff4498981496e942012b87e880ad4f6c4f392838a5c2f038de89500221333",
+      "challenge": "comparators/ComparatorChecks/Probability/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Probability.corollary_3_3",
+      "signature": "theorem corollary_3_3 (ω : Parameters) :\n    ∀ᵐ A ∂(equation8Law ω : Measure InfiniteHermitian), ∀ K : Set ℂ, IsCompact K →\n      TendstoUniformlyOn (fun (N : ℕ) (z : ℂ) => det (1 - (z / (N : ℂ)) • (corner N A).val))\n        (E ω) atTop K",
+      "signature_token_sha256": "d9d97aaa316f83fcfd0bbafffc758590468c549e83c3f893bf6947cd40c7ceb1",
+      "challenge": "comparators/ComparatorChecks/Probability/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Probability.theorem_4_3",
+      "signature": "theorem theorem_4_3 (β : ℝ) (hβ : 0 < β) :\n    (∀ (M : ProbabilityMeasure InterlacingArray)\n      (hM : Orbital.CoherentArrayLaw (β / 2) (div_pos hβ (by norm_num)) M),\n      ∃ ω : InterlacingArray → Parameters, Measurable ω ∧\n        M.map ω = (OV.Main.boundaryTheorems (β / 2) (div_pos hβ (by norm_num))).boundaryLaw M hM ∧\n        ∀ᵐ a ∂(M : Measure InterlacingArray), ∀ K : Set ℂ, IsCompact K →\n          TendstoUniformlyOn\n            (fun N z => ∏ i : Fin N, (1 - z * ((a.row N).x i : ℂ) / (N : ℂ)))\n            (E (ω a)) atTop K) ∧\n    (∀ ρ : ProbabilityMeasure LaguerrePolya,\n      ∃ M : ProbabilityMeasure InterlacingArray,\n        Orbital.CoherentArrayLaw (β / 2) (div_pos hβ (by norm_num)) M ∧\n        ∃ F : InterlacingArray → LaguerrePolya, Measurable F ∧ M.map F = ρ ∧\n          ∀ᵐ a ∂(M : Measure InterlacingArray), ∀ K : Set ℂ, IsCompact K →\n            TendstoUniformlyOn\n              (fun N z => ∏ i : Fin N, (1 - z * ((a.row N).x i : ℂ) / (N : ℂ)))\n              ((F a).val : ℂ → ℂ) atTop K)",
+      "signature_token_sha256": "71f6969caaad693078082f83365cc665c1f2e9ee4f7d5ad348362137f09dd2bc",
+      "challenge": "comparators/ComparatorChecks/Probability/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Probability.proposition_4_8_matrix",
+      "signature": "theorem proposition_4_8_matrix (ρ : ProbabilityMeasure LaguerrePolya) :\n    ∃! M : ProbabilityMeasure InfiniteHermitian,\n      UnitaryInfinityInvariant (M : Measure InfiniteHermitian) ∧ MatrixRealisesLP M ρ",
+      "signature_token_sha256": "b56a86aff3e807853eeb8c9b4205bb4fe9f3d67be2a14ec0b8c28aec29407737",
+      "challenge": "comparators/ComparatorChecks/Probability/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Probability.proposition_4_8_array",
+      "signature": "theorem proposition_4_8_array (β : ℝ) (hβ : 0 < β) (ρ : ProbabilityMeasure LaguerrePolya) :\n    ∃! M : ProbabilityMeasure InterlacingArray,\n      Orbital.CoherentArrayLaw (β / 2) (div_pos hβ (by norm_num)) M ∧ RealisesLP M ρ",
+      "signature_token_sha256": "844cd749d099da156fa484c1bbec4e98dd0d502cc4465f5d59281d6eb4ed208b",
+      "challenge": "comparators/ComparatorChecks/Probability/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Ensembles.point_one_complete",
+      "signature": "theorem point_one_complete (N : ℕ) (s : HPParameter) (η : ILParameter) :\n    (hermitianLebesgue N = ENNReal.ofReal\n      (Real.pi ^ (N * (N - 1) / 2) / (∏ k ∈ Finset.range N, (k.factorial : ℝ))) •\n        (matrixOrbitalKernel N ∘ₘ (chamberVolume N).withDensity\n          (fun x => ENNReal.ofReal (vandermondePower 2 x.x)))) ∧\n    (∃ Z : ℝ≥0∞, 0 < Z ∧ Z < ∞ ∧\n      (canonicalHuaPickrellMatrixLaw s : Measure InfiniteHermitian).map (corner N) =\n        Z⁻¹ • (hermitianLebesgue N).withDensity (fun A => hpMatrixBody s.value N (eigenvalues A))) ∧\n    (∃ Z : ℝ≥0∞, 0 < Z ∧ Z < ∞ ∧\n      (canonicalInverseLaguerreMatrixLaw η : Measure InfiniteHermitian).map (corner N) =\n        Z⁻¹ • (hermitianLebesgue N).withDensity (inverseLaguerreMatrixDensity η.value)) ∧\n    (∃ Z : ℝ≥0∞, 0 < Z ∧ Z < ∞ ∧\n      (laguerreLebesgueLaw η N : Measure (Hermitian N)) =\n        Z⁻¹ • (hermitianLebesgue N).withDensity (laguerreMatrixDensity η.value)) ∧\n    ((positiveHermitianLebesgue N).map scaledInverse = inverseJacobianHermitianMeasure N) ∧\n    ((laguerreLebesgueLaw η N : Measure (Hermitian N)).map scaledInverse =\n      (inverseLaguerreLebesgueLaw η N : Measure (Hermitian N)))",
+      "signature_token_sha256": "c6ae743337bd9bd0d7080df08d571fe9233e658e632762ce9968660367c95271",
+      "challenge": "comparators/ComparatorChecks/Ensembles/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Ensembles.huaPickrell_consistent",
+      "signature": "theorem huaPickrell_consistent (β : ℝ) (hβ : 0 < β) (s : HPParameter) :\n    HuaPickrellConsistency β hβ s",
+      "signature_token_sha256": "94084d43c81f252849dbeed0418c16c73afc9327dee6ef1c623d4a16e8be47f5",
+      "challenge": "comparators/ComparatorChecks/Ensembles/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Ensembles.inverseLaguerre_consistent",
+      "signature": "theorem inverseLaguerre_consistent (β : ℝ) (hβ : 0 < β) (η : ILParameter) :\n    InverseLaguerreConsistency β hβ η",
+      "signature_token_sha256": "c9b0c5a05d4e0ba6b71753d36494f7b39ca5f5a559b0d4aaec3be24f0bc2e2c0",
+      "challenge": "comparators/ComparatorChecks/Ensembles/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Ensembles.huaPickrell_matrix_convergence",
+      "signature": "theorem huaPickrell_matrix_convergence (s : HPParameter) :\n    ∃ ω : InfiniteHermitian → Parameters, Measurable ω ∧\n      (canonicalHuaPickrellMatrixLaw s).map ω =\n        (canonicalHuaPickrellMatrixInput s).boundaryLaw (boundaryTheorems 1 zero_lt_one) ∧\n      ∀ᵐ A ∂(canonicalHuaPickrellMatrixLaw s : Measure InfiniteHermitian),\n        ∀ K : Set ℂ, IsCompact K →\n          TendstoUniformlyOn\n            (fun (N : ℕ) (z : ℂ) => det (1 - (z / (N : ℂ)) • (corner N A).val))\n            (E (ω A)) atTop K",
+      "signature_token_sha256": "f751f43f86ef7daaff5c50ebe20378caca91beb27dad4d2632ad14cc76c98b8d",
+      "challenge": "comparators/ComparatorChecks/Ensembles/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Ensembles.huaPickrell_convergence",
+      "signature": "theorem huaPickrell_convergence (β : ℝ) (hβ : 0 < β) (s : HPParameter) :\n    ∃ ω : InterlacingArray → Parameters, Measurable ω ∧\n      (canonicalHuaPickrellArrayLaw β hβ s).map ω =\n        (canonicalHuaPickrellInput β hβ s).boundaryLaw\n          (boundaryTheorems (β / 2) (div_pos hβ (by norm_num))) ∧\n      ∀ᵐ a ∂(canonicalHuaPickrellArrayLaw β hβ s : Measure InterlacingArray),\n        Conditions a.normalizedRows (ω a) ∧\n        ∀ K : Set ℂ, IsCompact K →\n          TendstoUniformlyOn\n            (fun N z => ∏ i : Fin N, (1 - z * ((a.row N).x i : ℂ) / (N : ℂ)))\n            (E (ω a)) atTop K",
+      "signature_token_sha256": "254dc7b11fe1a46dc98a4aeace2b6efa426347657a402ce327dfc67c20497320",
+      "challenge": "comparators/ComparatorChecks/Ensembles/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Ensembles.inverseLaguerre_convergence",
+      "signature": "theorem inverseLaguerre_convergence (β : ℝ) (hβ : 0 < β) (η : ILParameter) :\n    ∃ ω : InterlacingArray → Parameters, Measurable ω ∧\n      (canonicalInverseLaguerreArrayLaw β hβ η).map ω =\n        (canonicalInverseLaguerreInput β hβ η).boundaryLaw\n          (boundaryTheorems (β / 2) (div_pos hβ (by norm_num))) ∧\n      ∀ᵐ a ∂(canonicalInverseLaguerreArrayLaw β hβ η : Measure InterlacingArray),\n        Conditions a.normalizedRows (ω a) ∧ PositiveBoundary (ω a) ∧\n        (∀ z : ℂ, E (ω a) z =\n          Complex.exp (((-(ω a).gamma1 + ∑' i, (ω a).pos i : ℝ) : ℂ) * z) *\n            (∏' i, (1 - z * ((ω a).pos i : ℂ)))) ∧\n        ∀ K : Set ℂ, IsCompact K →\n          TendstoUniformlyOn\n            (fun N z => ∏ i : Fin N, (1 - z * ((a.row N).x i : ℂ) / (N : ℂ)))\n            (E (ω a)) atTop K",
+      "signature_token_sha256": "11a0cba0a0bb9ae58e986bb8d0e00dddb441c419a142a01fe1544e22cb662c7e",
+      "challenge": "comparators/ComparatorChecks/Ensembles/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Ensembles.inverseLaguerre_bessel_identification",
+      "signature": "theorem inverseLaguerre_bessel_identification (η : ILParameter) :\n    (inverseLaguerreWishartBoundaryLaw η : Measure InverseWishart.Omega)\n        InverseWishart.omegaPlusZero = 1 ∧\n      InverseWishart.HasDeterminantalPositiveSpectrum (inverseLaguerreWishartBoundaryLaw η)\n        (InverseWishart.inverseBesselKernel η.value)",
+      "signature_token_sha256": "cd30d54ad62eb12863583f0d18645ac79564ba9f221fe9c791e464d148b619aa",
+      "challenge": "comparators/ComparatorChecks/Ensembles/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Ensembles.inverseLaguerre_bessel_convergence",
+      "signature": "theorem inverseLaguerre_bessel_convergence (η : ILParameter) :\n    ∃ ω : InfiniteHermitian → Parameters, Measurable ω ∧\n      (canonicalInverseLaguerreMatrixLaw η).map ω = inverseLaguerreBoundaryLaw η ∧\n      ∀ᵐ A ∂(canonicalInverseLaguerreMatrixLaw η : Measure InfiniteHermitian),\n        (∀ z : ℂ, E (ω A) z = ∏' i, (1 - z * ((ω A).pos i : ℂ))) ∧\n        ∀ K : Set ℂ, IsCompact K →\n          TendstoUniformlyOn\n            (fun (N : ℕ) (z : ℂ) => det (1 - (z / (N : ℂ)) • (corner N A).val))\n            (fun z => ∏' i, (1 - z * ((ω A).pos i : ℂ))) atTop K",
+      "signature_token_sha256": "ce8f90262ba25b47a0c7382da116097ff52729b91f2d7b79eddf7c0200cfac00",
+      "challenge": "comparators/ComparatorChecks/Ensembles/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Ensembles.huaPickrell_determinantal_identification",
+      "signature": "theorem huaPickrell_determinantal_identification (s : ℝ) (hs : (-1/2 : ℝ)<s) :\n    ISDE.IsHuaPickrellDeterminantal s\n      (huaPickrellCoreBoundaryLaw (s : ℂ) (by simpa using hs) : Measure OrbitalBeta.Draft.Omega)",
+      "signature_token_sha256": "e3ed109d0714215ee1bd26c2e58f8d2d94a691e2e02d2d5af5cc9c3c33406939",
+      "challenge": "comparators/ComparatorChecks/Ensembles/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Ensembles.huaPickrell_boundary_gaussian_zero",
+      "signature": "theorem huaPickrell_boundary_gaussian_zero (s : ℂ) (hs : (-1/2 : ℝ)<s.re) :\n    ∀ᵐ p ∂(huaPickrellBoundaryLaw s hs : Measure Parameters), p.gamma2 = 0",
+      "signature_token_sha256": "c62ced9b86d920daf64005f6645554ddbc72c9e9913d0eb9fc49382db4ff44d7",
+      "challenge": "comparators/ComparatorChecks/Ensembles/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Ensembles.huaPickrell_boundary_principalValue",
+      "signature": "theorem huaPickrell_boundary_principalValue (s : ℝ) (hs : (-1/2 : ℝ)<s) :\n    ∀ᵐ p ∂(huaPickrellBoundaryLaw (s : ℂ) (by simpa using hs) : Measure OV.Parameters),\n      Tendsto (pvSum p) atTop (𝓝 p.gamma1) ∧ p.gamma2=0",
+      "signature_token_sha256": "e12cec85777fac719436405ed4365cd6e1b6905d9cf54fda43187aba4ffefbd5",
+      "challenge": "comparators/ComparatorChecks/Ensembles/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Ensembles.huaPickrell_pv_convergence",
+      "signature": "theorem huaPickrell_pv_convergence (s : ℝ) (hs : (-1/2 : ℝ)<s) :\n    ∃ ω : MatrixModel.InfiniteHermitian → OV.Parameters, Measurable ω ∧\n      (Ensembles.canonicalHuaPickrellMatrixLaw ⟨(s : ℂ), by change -(1/2 : ℝ)<s; linarith⟩).map ω =\n        huaPickrellBoundaryLaw (s : ℂ) (by simpa using hs) ∧\n      ∀ᵐ A ∂(Ensembles.canonicalHuaPickrellMatrixLaw ⟨(s : ℂ), by change -(1/2 : ℝ)<s; linarith⟩ :\n        Measure MatrixModel.InfiniteHermitian),\n        (∀ z : ℂ, Tendsto (fun R : ℝ => pvProduct (ω A) R z) atTop (𝓝 (OV.E (ω A) z))) ∧\n        ∀ K : Set ℂ, IsCompact K → TendstoUniformlyOn\n          (fun (N : ℕ) (z : ℂ) => Matrix.det (1-(z/(N : ℂ)) • (MatrixModel.corner N A).val))\n          (OV.E (ω A)) atTop K",
+      "signature_token_sha256": "18b0aa3e733e31439ffb3d9854659fc9197d406f665aa4f52c8f591122856810",
+      "challenge": "comparators/ComparatorChecks/Ensembles/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.Ensembles.huaPickrell_zero_sine_kernel",
+      "signature": "theorem huaPickrell_zero_sine_kernel :\n    (∀ z w : ℝ, z≠0 → w≠0 → z≠w → ISDE.huaPickrellBesselKernel 0 z w =\n      (1/Real.pi)*(Real.sin (w⁻¹-z⁻¹)/(z-w))) ∧\n    (∀ z : ℝ, z≠0 → ISDE.huaPickrellBesselKernel 0 z z = 1/(Real.pi*z^2))",
+      "signature_token_sha256": "bc39e114c0b21ed38c9dde0eba9d29cfdb77c6d634ce054a9a750582c0994ba2",
+      "challenge": "comparators/ComparatorChecks/Ensembles/Challenge.lean",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    }
+  ]
+}
